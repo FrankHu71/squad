@@ -1,0 +1,26 @@
+{
+  "universe_usage_history": [
+    {
+      "universe": "Firefly",
+      "assignment_id": "recipe-app-2026-04-28",
+      "date": "2026-04-28",
+      "agents_cast": ["Mal", "Wash", "Kaylee", "Simon"]
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "recipe-app-2026-04-28": {
+      "universe": "Firefly",
+      "project": "Recipe sharing app (React + Node)",
+      "created_at": "2026-04-28",
+      "created_by": "Frank Hu",
+      "cast": {
+        "Mal": "Lead",
+        "Wash": "Frontend Dev",
+        "Kaylee": "Backend Dev",
+        "Simon": "Tester",
+        "Scribe": "Scribe",
+        "Ralph": "Work Monitor"
+      }
+    }
+  }
+}
